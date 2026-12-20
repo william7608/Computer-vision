@@ -21,11 +21,13 @@ balanced accuracy on imbalanced data.
 > **Pending: filled in after the Kaggle training run.**
 > Format: `Video-level AUC: 0.xx (CNN) vs 0.xx (FFT baseline), DFDC test split, identity-disjoint`
 
+On an identity-disjoint DFDC subset, EfficientNet-B0 reaches **0.79 frame AUC** and **0.82 video AUC**, against about **0.46** for a classical FFT-spectrum baseline (roughly chance).
+> 
 | Model | Frame AUC | Frame bal. acc | Video AUC (mean prob) | Video bal. acc (majority vote) |
 |---|---|---|---|---|
-| Baseline: FFT spectrum + logistic regression | – | – | – | – |
-| CNN: EfficientNet-B0, transfer learning | – | – | – | – |
-
+| CNN (EfficientNet-B0) | 0.793 | 0.699 | 0.821 | 0.661 |
+| CNN (EfficientNet-B0), val-tuned thr=0.48 | 0.793 | 0.628 | 0.821 | 0.589 |
+| Baseline (FFT spectrum + logistic regression) | 0.463 | 0.485 | 0.464 | 0.536 |
 <!-- After training: paste runs/<arch>/eval/results.md here and add
      assets/roc.png and assets/explain_grid.png -->
 
