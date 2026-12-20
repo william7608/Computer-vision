@@ -17,7 +17,8 @@ balanced accuracy on imbalanced data.
      then replace this comment with:  ![demo](assets/demo.gif)  -->
 
 ## Result
-
+### What the CNN looks at (Grad-CAM, real DFDC faces)
+![Explain grid](assets/explain_grid.png)
 > **Pending: filled in after the Kaggle training run.**
 > Format: `Video-level AUC: 0.xx (CNN) vs 0.xx (FFT baseline), DFDC test split, identity-disjoint`
 
