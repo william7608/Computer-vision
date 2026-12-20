@@ -12,28 +12,30 @@ and misinformation. Detection is an active research problem and the department's
 deepfake-detection research theme. This project builds the standard pipeline end to
 end and evaluates it honestly: identity-disjoint splits, video-level metrics and
 balanced accuracy on imbalanced data.
+
+
 ![demo](assets/demo.gif)
 
 ## Result
-### What the CNN looks at (Grad-CAM, real DFDC faces)
-![Explain grid](assets/explain_grid.png)
-> **Pending: filled in after the Kaggle training run.**
-> Format: `Video-level AUC: 0.xx (CNN) vs 0.xx (FFT baseline), DFDC test split, identity-disjoint`
 
-On an identity-disjoint DFDC subset, EfficientNet-B0 reaches **0.79 frame AUC** and **0.82 video AUC**, against about **0.46** for a classical FFT-spectrum baseline (roughly chance).
-> 
+**On an identity-disjoint DFDC subset, EfficientNet-B0 reaches 0.79 frame AUC and 0.82 video AUC, against about 0.46 for a classical FFT-spectrum baseline (roughly chance).**
+
 | Model | Frame AUC | Frame bal. acc | Video AUC (mean prob) | Video bal. acc (majority vote) |
 |---|---|---|---|---|
 | CNN (EfficientNet-B0) | 0.793 | 0.699 | 0.821 | 0.661 |
 | CNN (EfficientNet-B0), val-tuned thr=0.48 | 0.793 | 0.628 | 0.821 | 0.589 |
 | Baseline (FFT spectrum + logistic regression) | 0.463 | 0.485 | 0.464 | 0.536 |
-> **Setup:** trained on a subset of the DFDC sample (50 videos per class, 6 frames per video, 1 head epoch + 2 fine-tune epochs) because of time limits. The test set is identity-disjoint but small (14 videos, 66 frames), so the numbers are noisy and should be read as indicative, not final.
-> ![ROC curves](assets/roc.png)
+
+> **How the DFDC run was done:** attaching the competition to a Kaggle notebook forces an old Python 3.6 environment. I copied `train_sample_videos` into a helper notebook's output and used that as the input of the training notebook (`DATA_ROOT` in the setup cell), which runs on the current environment.
+
+> **Setup:** trained on a subset of the DFDC sample (50 videos per class, 6 frames per video, 1 head epoch + 2 fine-tune epochs) because of time limits. The test set is identity-disjoint but small (14 videos, 66 frames), so the numbers are noisy and should be read as indicative, not final. The validation-tuned threshold did not help here, most likely because the validation set was tiny.
+
+![ROC curves](assets/roc.png)
 ![Frame-level confusion matrix](assets/confusion_frame.png)
 ![Video-level confusion matrix](assets/confusion_video.png)
-<!-- After training: paste runs/<arch>/eval/results.md here and add
-     assets/roc.png and assets/explain_grid.png -->
 
+### What the CNN looks at (Grad-CAM, real DFDC faces)
+![Explain grid](assets/explain_grid.png)
 Until the real-data run is done, the design choices are compared on controllable
 synthetic data: see [Benchmarks](#benchmarks-synthetic-data-cpu-only) below.
 
@@ -199,13 +201,11 @@ assets/          benchmark figures
   newer generation methods. Treat the output as a course demo, not forensic evidence.
 - Each frame is still classified on its own. Frame *order* is used only when frame scores
   are combined (`streak`, `window_peak`); flicker between frames is not modelled by the CNN.
-- The benchmark numbers use a synthetic cue and untrained-from-scratch CNNs. They compare design
-  choices, not real-world accuracy; the real DFDC / FF++ run is still to be done.
+- The benchmark numbers use a synthetic cue and untrained-from-scratch CNNs. T...they compare design choices, not real-world accuracy. The real DFDC result above comes from a small subset (14 test videos); FF++ has not been run.
 - Face detection fails on profile views and very small faces. Those frames are skipped.
 
 ## What I learned
-<!-- TODO (2 sentences, in your own words): e.g. the moment the identity-disjoint
-     split dropped the accuracy, or what the Grad-CAM maps showed. -->
 
+A simple frequency-based baseline (FFT spectrum + logistic regression) performed at about chance level (0.46 AUC), while a pretrained EfficientNet-B0 fine-tuned for only three epochs reached roughly 0.8 AUC (0.79 per frame, 0.82 per video), so learned features matter a lot for deepfake detection. Because the test set had only 14 videos and the split is by identity, the accuracy numbers moved a lot with every single video, which taught me that evaluation design and small-sample noise matter as much as the model, and that these results are indicative rather than final.
 ## Built with
 Python · PyTorch · torchvision · OpenCV · scikit-learn · Gradio. CSE381 Computer Vision, MSA University.
