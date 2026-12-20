@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data, outputs, model weights (large / not ours to redistribute)
+data/
+runs/
+checkpoints/
+results.zip
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.explain.png
+
+# Gradio
+.gradio/
+flagged/
+
+# Secrets / personal
+.env
+*.env
+kaggle.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
