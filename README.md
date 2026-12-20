@@ -71,8 +71,8 @@ flowchart LR
 Python 3.12+ (see `requirements.txt`).
 
 ```bash
-git clone https://github.com/Kerolosayman231/computer-vision-project
-cd computer-vision-project
+git clone https://github.com/william7608/Computer-vision
+cd Computer-vision
 pip install -r requirements.txt
 pytest -q                                                   # ~1-2 min, 270+ tests on synthetic data (CPU)
 python main.py prepare --dataset dfdc --root /path/to/train_sample_videos --out data/dfdc
