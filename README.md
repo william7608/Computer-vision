@@ -12,9 +12,7 @@ and misinformation. Detection is an active research problem and the department's
 deepfake-detection research theme. This project builds the standard pipeline end to
 end and evaluates it honestly: identity-disjoint splits, video-level metrics and
 balanced accuracy on imbalanced data.
-
-<!-- TODO: record a ~20 s GIF of app.py running, save it as assets/demo.gif,
-     then replace this comment with:  ![demo](assets/demo.gif)  -->
+![demo](assets/demo.gif)
 
 ## Result
 ### What the CNN looks at (Grad-CAM, real DFDC faces)
