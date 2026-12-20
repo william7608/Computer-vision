@@ -28,6 +28,10 @@ On an identity-disjoint DFDC subset, EfficientNet-B0 reaches **0.79 frame AUC** 
 | CNN (EfficientNet-B0) | 0.793 | 0.699 | 0.821 | 0.661 |
 | CNN (EfficientNet-B0), val-tuned thr=0.48 | 0.793 | 0.628 | 0.821 | 0.589 |
 | Baseline (FFT spectrum + logistic regression) | 0.463 | 0.485 | 0.464 | 0.536 |
+> **Setup:** trained on a subset of the DFDC sample (50 videos per class, 6 frames per video, 1 head epoch + 2 fine-tune epochs) because of time limits. The test set is identity-disjoint but small (14 videos, 66 frames), so the numbers are noisy and should be read as indicative, not final.
+> ![ROC curves](assets/roc.png)
+![Frame-level confusion matrix](assets/confusion_frame.png)
+![Video-level confusion matrix](assets/confusion_video.png)
 <!-- After training: paste runs/<arch>/eval/results.md here and add
      assets/roc.png and assets/explain_grid.png -->
 
