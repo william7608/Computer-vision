@@ -1,0 +1,9 @@
+numpy==2.5.4
+opencv-python==4.11.0.86
+pillow==11.1.0
+torch==2.11.0
+torchvision==0.26.0
+gradio==6.34.0
+# only for train.py and evaluate.py
+scikit-learn==1.9.1
+matplotlib==3.11.2
