@@ -1,0 +1,5 @@
+numpy==2.5.4
+opencv-python==4.11.0.86
+pillow==11.1.0
+gradio==6.34.0
+rawpy==0.28.0
