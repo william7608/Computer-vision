@@ -1,0 +1,1394 @@
+{
+ "sheet_001_easy.jpg": {
+  "student_id": "826713",
+  "difficulty": "easy",
+  "markers": [
+   [
+    106.05000305175781,
+    164.52999877929688
+   ],
+   [
+    920.969970703125,
+    133.4199981689453
+   ],
+   [
+    971.969970703125,
+    1376.199951171875
+   ],
+   [
+    153.83999633789062,
+    1395.25
+   ]
+  ],
+  "answers": [
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "MULTI",
+    "choice": null,
+    "type": "multi"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "faint"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "BLANK",
+    "choice": null,
+    "type": "blank"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "erased"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "BLANK",
+    "choice": null,
+    "type": "blank"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   }
+  ]
+ },
+ "sheet_002_medium.jpg": {
+  "student_id": "276373",
+  "difficulty": "medium",
+  "markers": [
+   [
+    177.9499969482422,
+    254.69000244140625
+   ],
+   [
+    1031.1600341796875,
+    373.67999267578125
+   ],
+   [
+    891.969970703125,
+    1501.449951171875
+   ],
+   [
+    87.05000305175781,
+    1382.800048828125
+   ]
+  ],
+  "answers": [
+   {
+    "status": "BLANK",
+    "choice": null,
+    "type": "blank"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "erased"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "faint"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "MULTI",
+    "choice": null,
+    "type": "multi"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "erased"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "MULTI",
+    "choice": null,
+    "type": "multi"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "MULTI",
+    "choice": null,
+    "type": "multi"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "erased"
+   }
+  ]
+ },
+ "sheet_003_hard.jpg": {
+  "student_id": "852840",
+  "difficulty": "hard",
+  "markers": [
+   [
+    118.05999755859375,
+    250.61000061035156
+   ],
+   [
+    638.4299926757812,
+    121.56999969482422
+   ],
+   [
+    727.77001953125,
+    933.1300048828125
+   ],
+   [
+    277.9200134277344,
+    1044.8199462890625
+   ]
+  ],
+  "answers": [
+   {
+    "status": "BLANK",
+    "choice": null,
+    "type": "blank"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "faint"
+   },
+   {
+    "status": "MULTI",
+    "choice": null,
+    "type": "multi"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "faint"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "faint"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   }
+  ]
+ },
+ "sheet_004_easy.jpg": {
+  "student_id": "929765",
+  "difficulty": "easy",
+  "markers": [
+   [
+    258.2200012207031,
+    164.5399932861328
+   ],
+   [
+    1051.449951171875,
+    176.88999938964844
+   ],
+   [
+    993.1300048828125,
+    1377.699951171875
+   ],
+   [
+    188.75999450683594,
+    1348.219970703125
+   ]
+  ],
+  "answers": [
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "erased"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "BLANK",
+    "choice": null,
+    "type": "blank"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "BLANK",
+    "choice": null,
+    "type": "blank"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "MULTI",
+    "choice": null,
+    "type": "multi"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "erased"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "erased"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "MULTI",
+    "choice": null,
+    "type": "multi"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   }
+  ]
+ },
+ "sheet_005_medium.jpg": {
+  "student_id": "627753",
+  "difficulty": "medium",
+  "markers": [
+   [
+    225.30999755859375,
+    315.6099853515625
+   ],
+   [
+    1018.1500244140625,
+    342.8399963378906
+   ],
+   [
+    936.3900146484375,
+    1380.0899658203125
+   ],
+   [
+    175.75999450683594,
+    1359.010009765625
+   ]
+  ],
+  "answers": [
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "faint"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "MULTI",
+    "choice": null,
+    "type": "multi"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "erased"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   }
+  ]
+ },
+ "sheet_006_hard.jpg": {
+  "student_id": "690148",
+  "difficulty": "hard",
+  "markers": [
+   [
+    233.55999755859375,
+    124.55000305175781
+   ],
+   [
+    762.47998046875,
+    171.94000244140625
+   ],
+   [
+    649.7899780273438,
+    941.739990234375
+   ],
+   [
+    197.55999755859375,
+    931.5
+   ]
+  ],
+  "answers": [
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "BLANK",
+    "choice": null,
+    "type": "blank"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "partial"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   }
+  ]
+ },
+ "sheet_007_easy.jpg": {
+  "student_id": "136346",
+  "difficulty": "easy",
+  "markers": [
+   [
+    194.52000427246094,
+    275.6400146484375
+   ],
+   [
+    998.1400146484375,
+    238.32000732421875
+   ],
+   [
+    1032.510009765625,
+    1403.5899658203125
+   ],
+   [
+    229.32000732421875,
+    1434.530029296875
+   ]
+  ],
+  "answers": [
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "faint"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "BLANK",
+    "choice": null,
+    "type": "blank"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "erased"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "faint"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "BLANK",
+    "choice": null,
+    "type": "blank"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   }
+  ]
+ },
+ "sheet_008_medium.jpg": {
+  "student_id": "375490",
+  "difficulty": "medium",
+  "markers": [
+   [
+    311.0400085449219,
+    212.1999969482422
+   ],
+   [
+    1074.6300048828125,
+    239.83999633789062
+   ],
+   [
+    1024.6099853515625,
+    1290.7099609375
+   ],
+   [
+    291.19000244140625,
+    1292.97998046875
+   ]
+  ],
+  "answers": [
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "erased"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "MULTI",
+    "choice": null,
+    "type": "multi"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "partial"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "erased"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "D",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "E",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "A",
+    "type": "single"
+   },
+   {
+    "status": "REVIEW",
+    "choice": null,
+    "type": "faint"
+   },
+   {
+    "status": "OK",
+    "choice": "B",
+    "type": "single"
+   },
+   {
+    "status": "OK",
+    "choice": "C",
+    "type": "single"
+   }
+  ]
+ }
+}

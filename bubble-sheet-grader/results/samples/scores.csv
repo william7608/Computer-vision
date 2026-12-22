@@ -1,0 +1,9 @@
+file,student_id,score,total,percent,needs_review,review_questions,multi_questions
+sheet_001_easy.jpg,826713,8,30,26.7,True,14,2
+sheet_002_medium.jpg,276373,23,30,76.7,True,6,8 14 26
+sheet_003_hard.jpg,852840,19,30,63.3,True,2 11 18,3
+sheet_004_easy.jpg,929765,19,30,63.3,False,,21 29
+sheet_005_medium.jpg,627753,12,30,40.0,True,16,28
+sheet_006_hard.jpg,690148,22,30,73.3,True,22,
+sheet_007_easy.jpg,136346,14,30,46.7,True,3 20,
+sheet_008_medium.jpg,375490,15,30,50.0,True,15 28,6
