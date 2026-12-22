@@ -1,0 +1,5 @@
+numpy==2.5.4
+opencv-python==4.11.0.86
+pillow==11.1.0
+# only for train.py and evaluate.py
+scikit-learn==1.9.1
