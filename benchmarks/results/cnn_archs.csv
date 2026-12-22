@@ -1,9 +1,0 @@
-model,strength,params_total,train_sec,infer_ms,frame_auc,video_auc,video_bal_acc,video_bal_acc_tuned
-CNN:resnet18,1.0,11177025,64.6,6.0,1.0,1.0,1.0,1.0
-CNN:mobilenet_v2,1.0,2225153,50.2,6.4,0.5125,0.53,0.5,0.5
-baseline:fft_color,1.0,0,0.0,0.0,1.0,1.0,1.0,1.0
-CNN:efficientnet_b0,1.0,4008829,71.0,6.4,0.978,1.0,0.5,1.0
-baseline:fft_color,0.5,0,0.0,0.0,1.0,1.0,1.0,1.0
-CNN:resnet18,0.5,11177025,63.2,8.7,0.6136,0.92,0.5,0.7
-baseline:fft_color,0.3,0,0.0,0.0,1.0,1.0,1.0,1.0
-CNN:resnet18,0.3,11177025,67.4,8.2,0.5663,0.74,0.5,0.5
