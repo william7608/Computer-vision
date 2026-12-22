@@ -1,0 +1,16 @@
+{
+  "roi_top": 0.62,
+  "roi_bottom": 1.0,
+  "roi_top_left": 0.42,
+  "roi_top_right": 0.58,
+  "roi_bottom_left": 0.03,
+  "roi_bottom_right": 0.99,
+  "vp_x": 0.505,
+  "vp_y": 0.58,
+  "vp_tol": 0.05,
+  "lane_width": [0.6, 0.95],
+  "stretch_pct": 99.7,
+  "mark_width": 0.022,
+  "hough_min_length": 35,
+  "min_support": 20.0
+}
