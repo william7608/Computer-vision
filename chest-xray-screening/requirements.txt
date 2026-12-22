@@ -1,0 +1,5 @@
+numpy==2.5.4
+opencv-python==4.11.0.86
+pillow==11.1.0
+torch==2.11.0
+torchvision==0.26.0
